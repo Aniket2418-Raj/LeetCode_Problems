@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/0217-contains-duplicate) |
+| [2262-total-appeal-of-a-string](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
 | ------- |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/0013-roman-to-integer) |
+| [2262-total-appeal-of-a-string](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 ## Array
 |  |
 | ------- |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [2262-total-appeal-of-a-string](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/2262-total-appeal-of-a-string) |
 ## Sliding Window
 |  |
 | ------- |
