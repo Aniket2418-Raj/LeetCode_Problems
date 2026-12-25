@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/0013-roman-to-integer) |
+| [0672-bulb-switcher-ii](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
 ## String
 |  |
 | ------- |
@@ -68,4 +69,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/0004-median-of-two-sorted-arrays) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/Aniket2418-Raj/LeetCode_Problems/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
